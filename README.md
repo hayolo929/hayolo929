@@ -1,111 +1,28 @@
-<p align="center">
-  <img src="URL_TO_YOUR_CUSTOM_BANNER_IMAGE_HERE" alt="Rezky's Dev Banner" />
-</p>
+!{[Rezky Ramadhan Sagala](img/github-header-banner.png)
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/hayolo929-hayolo929-cyan?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+# 💫 About Me:
+I'm Rezky Ramadhan Sagala<br>Front-end | Software Engineering Student at Polytechnic State Medan (D4) TRPL<br>experience in the field of web developer for 2+ years<br>
 
-# 👋 Rezky Ramadhan Sagala
 
-### Junior Front-End Developer
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rezkyy.end) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFwuAD5mRxQeAAAAaBTIHBwWfqELE1Ej8ZCVJFu0_DrYfztXebnLTixRzhPk7Zob159LaMfGAdpeLMJjtBKy-WbPdhFo6u-aYl65DaNuKogXPpw5fTrgTI8t3cR8wT5LMSlKW4=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Frezky-ramadhan-sagala-06844a380) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rezkyramadhansagala@gmail.com) 
 
-*🚀 Crafting pixel-perfect, responsive, and intuitive digital experiences. Specializing in turning complex ideas into functional and beautiful web solutions.*
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=hayolo929&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=hayolo929&theme=vue-dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=hayolo929&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- 🌱 **LEARNING FOCUS:** Mastering **React.js ecosystem**, deep-diving into **Tailwind CSS**, and exploring **Server-Side Rendering (SSR)** with Next.js.
-- 👯 **COLLABORATION:** Open to exciting projects in the Front-End space and contributing to **Open Source**.
-- 📫 **CONTACT:** Send me a message!
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=hayolo929&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
----
-
-## 🛠️ The Tech Ecosystem
-
-A carefully curated stack focused on performance, scalability, and exceptional user interfaces.
-
-### Languages & Logic
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-### Frameworks & UI
-
-<p>
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-### Essential Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=hayolo929&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## ⚡ Current Vibes & Learning
-
-Stay connected with what I'm listening to and watching. (requires API integration)
-
-### 🎵 Now Playing
-
-<p align="left">
-  <!-- 
-  This requires an API integration. Here's a template for a dynamic Spotify badge 
-  if you want to implement it using a service like Vercel Functions.
-  Replace 'hayolo929' with your actual username. 
-  -->
-  <a href="https://github.com/hayolo929">
-    <img src="https://now-playing-spotify-alpha.vercel.app/api/now-playing?user=hayolo929" alt="Currently Playing" />
-  </a>
-</p>
-
-### 📺 Recently Watching / Studying
-
-<p align="left">
-  <!-- 
-  A template for showing your recent Youtube or Twitch activity.
-  Replace with your own widget. 
-  -->
-  <a href="URL_TO_YOUR_YOUTUBE_OR_TWITCH_CHANNEL">
-    <img src="https://ytbadges.onrender.com/latest/hayolo929?title=Learning%20Development" alt="Learning Now" />
-  </a>
-</p>
-
----
-
-## 📊 My Coding Universe
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hayolo929&show_icons=true&theme=neon&hide_border=true&bg_color=0D1117" alt="Coding Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=hayolo929&theme=neon&hide_border=true" alt="Streak Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hayolo929&layout=compact&theme=neon&hide_border=true&langs_count=6" alt="Language Mix" />
-</p>
-
----
-
-## 📫 Let's Build Something Amazing!
-
-<p align="center">
-  <a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://linktr.ee/YOUR_LINKTREE_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
-  </a>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
