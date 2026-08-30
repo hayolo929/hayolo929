@@ -1,66 +1,111 @@
-<h1 align="center">Hi there, I'm Rezky Ramadhan Sagala! 👋</h1>
-<h3 align="center">A passionate Junior Front-End Developer from Indonesia 🇮🇩</h3>
+<p align="center">
+  <img src="URL_TO_YOUR_CUSTOM_BANNER_IMAGE_HERE" alt="Rezky's Dev Banner" />
+</p>
+
+---
 
 <p align="center">
+  <img src="https://img.shields.io/badge/hayolo929-hayolo929-cyan?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+# 👋 Rezky Ramadhan Sagala
+
+### Junior Front-End Developer
+
+*🚀 Crafting pixel-perfect, responsive, and intuitive digital experiences. Specializing in turning complex ideas into functional and beautiful web solutions.*
+
+- 🌱 **LEARNING FOCUS:** Mastering **React.js ecosystem**, deep-diving into **Tailwind CSS**, and exploring **Server-Side Rendering (SSR)** with Next.js.
+- 👯 **COLLABORATION:** Open to exciting projects in the Front-End space and contributing to **Open Source**.
+- 📫 **CONTACT:** Send me a message!
+
+---
+
+## 🛠️ The Tech Ecosystem
+
+A carefully curated stack focused on performance, scalability, and exceptional user interfaces.
+
+### Languages & Logic
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
+
+### Frameworks & UI
+
+<p>
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
+
+### Essential Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+</p>
+
+---
+
+## ⚡ Current Vibes & Learning
+
+Stay connected with what I'm listening to and watching. (requires API integration)
+
+### 🎵 Now Playing
+
+<p align="left">
+  <!-- 
+  This requires an API integration. Here's a template for a dynamic Spotify badge 
+  if you want to implement it using a service like Vercel Functions.
+  Replace 'hayolo929' with your actual username. 
+  -->
   <a href="https://github.com/hayolo929">
-    <img src="https://komarev.com/ghpvc/?username=hayolo929&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+    <img src="https://now-playing-spotify-alpha.vercel.app/api/now-playing?user=hayolo929" alt="Currently Playing" />
+  </a>
+</p>
+
+### 📺 Recently Watching / Studying
+
+<p align="left">
+  <!-- 
+  A template for showing your recent Youtube or Twitch activity.
+  Replace with your own widget. 
+  -->
+  <a href="URL_TO_YOUR_YOUTUBE_OR_TWITCH_CHANNEL">
+    <img src="https://ytbadges.onrender.com/latest/hayolo929?title=Learning%20Development" alt="Learning Now" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
-
-- 🎓 I'm currently studying **Applied Software Engineering (D4 TRPL)**, focusing on building scalable and impactful tech solutions.
-- 🌱 Deep-diving into **Modern Front-End Development**, crafting clean, responsive, and intuitive user interfaces.
-- 🤝 Always eager to expand my professional network and connect with fellow developers in the tech industry.
-- 🏆 Continuously upskilling to stay industry-ready, currently holding 10+ professional certifications across various tech domains.
-- 💡 **Goal:** To create real-world technological solutions that make a meaningful impact.
-
----
-
-### 🛠️ The Stack & Tools
-
-**Front-End Development:**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-</p>
-
-**Backend & Database (Familiarity):**
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-**Tools & Workflow:**
-<p>
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-### 📊 GitHub Stats
+## 📊 My Coding Universe
 
 <p align="center">
-  <a href="https://github.com/hayolo929">
-    <img src="https://github-readme-stats.vercel.app/api?username=hayolo929&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Rezky's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hayolo929&show_icons=true&theme=neon&hide_border=true&bg_color=0D1117" alt="Coding Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=hayolo929&theme=neon&hide_border=true" alt="Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hayolo929&layout=compact&theme=neon&hide_border=true&langs_count=6" alt="Language Mix" />
+</p>
+
+---
+
+## 📫 Let's Build Something Amazing!
+
+<p align="center">
+  <a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
----
-
-### 📫 Let's Connect!
-
-<p align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://linktr.ee/YOUR_LINKTREE_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
   </a>
-</p> 
+</p>
