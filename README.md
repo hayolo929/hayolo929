@@ -1,4 +1,4 @@
-!{[Rezky Ramadhan Sagala](img/github-header-banner.png)
+![Rezky Ramadhan Sagala](img/github-header-banner.png)
 
 ---
 
